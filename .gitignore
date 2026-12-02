@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+# Kişisel veriler (kullanım günlüğü, öğretilen eşyalar, rekorlar)
+saglik_gunlugu.csv
+ogretilenler.json
+ogretilen_esyalar.json
+rekorlar.json
+.DS_Store
